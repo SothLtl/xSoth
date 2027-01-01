@@ -2,10 +2,13 @@
 
 Windows x64 桌面开发工作台。按项目和环境集中管理接口调试、数据库查询、SSH 终端、Docker 容器、日志与部署任务。
 
-[下载 Windows x64 安装包](https://github.com/SothLtl/xSoth/releases/latest/download/xSoth-Setup-x64.exe) · [查看版本记录和文件校验值](https://github.com/SothLtl/xSoth/releases)
+[轻量安装包](https://github.com/SothLtl/xSoth/releases/latest/download/xSoth-Setup-x64.exe) · [完整离线包](https://github.com/SothLtl/xSoth/releases/latest/download/xSoth-Offline-x64.exe) · [版本记录和文件校验值](https://github.com/SothLtl/xSoth/releases)
 
-## [1.1.0 版本更新](https://github.com/SothLtl/xSoth/releases/tag/v1.1.0)
+## [1.1.0 修订版](https://github.com/SothLtl/xSoth/releases/tag/v1.1.0)
 
+已安装 1.0.0 的用户请重新检查更新，获取新的轻量安装包。已安装初版 1.1.0 的用户请下载轻量包，退出 xSoth 后手动覆盖安装一次。同版本不会触发自动升级。
+
+- GitHub 更新使用轻量安装包。修订版支持自动测速、跟随系统、手动代理和直连，可选择 4、8 或 16 路并发，显示下载速度和预计剩余时间，支持暂停和断点续传。
 - 在「开发工具 → 图表绘制」中绘制流程图、思维导图和架构图，支持打开和保存 draw.io 文件。
 - 配置 AI 助手后，可以用自然语言生成图纸，继续在当前页修改，保留手动调整的节点位置和样式。
 - 在「关于 xSoth」和「软件更新」中直接访问 GitHub 和下载安装包。
@@ -13,7 +16,7 @@ Windows x64 桌面开发工作台。按项目和环境集中管理接口调试�
 
 ## 首次安装
 
-1. 下载 `xSoth-Setup-x64.exe`。安装包已包含 WebView2 运行时。
+1. Windows x64 已安装 WebView2 时使用 `xSoth-Setup-x64.exe`。未安装或不确定时使用含运行时的 `xSoth-Offline-x64.exe`。
 2. 保存工作、退出旧版，运行安装程序。使用同一个 Windows 账户安装时会保留原工作区。
 3. 打开 xSoth，在「偏好设置 → 软件更新」中检查 GitHub 更新，可按需开启启动时检查。
 
