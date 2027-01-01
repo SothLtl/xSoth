@@ -4,6 +4,13 @@ Windows x64 桌面开发工作台。按项目和环境集中管理接口调试�
 
 [下载 Windows x64 安装包](https://github.com/SothLtl/xSoth/releases/latest/download/xSoth-Setup-x64.exe) · [查看版本记录和文件校验值](https://github.com/SothLtl/xSoth/releases)
 
+## [1.1.0 版本更新](https://github.com/SothLtl/xSoth/releases/tag/v1.1.0)
+
+- 在「开发工具 → 图表绘制」中绘制流程图、思维导图和架构图，支持打开和保存 draw.io 文件。
+- 配置 AI 助手后，可以用自然语言生成图纸，继续在当前页修改，保留手动调整的节点位置和样式。
+- 在「关于 xSoth」和「软件更新」中直接访问 GitHub 和下载安装包。
+- 移除测试版网络抓包模块。原先将该模块设为启动页的用户，升级后会进入项目概览。
+
 ## 首次安装
 
 1. 下载 `xSoth-Setup-x64.exe`。安装包已包含 WebView2 运行时。
